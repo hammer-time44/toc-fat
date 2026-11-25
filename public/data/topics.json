@@ -1,0 +1,296 @@
+[
+ {
+  "id": "m1",
+  "topics": [
+   {
+    "topic": "Proof Techniques (Contrapositive, Induction)",
+    "refs": [
+     "B1-23-24-Q1(a)",
+     "B2-23-24-Q1(b)",
+     "F1-24-25-Q1(a)"
+    ]
+   },
+   {
+    "topic": "Alphabets, Strings & Language Operations",
+    "refs": [
+     "B1-23-24-Q1(b)",
+     "B1-25-26-Q1",
+     "B2-25-26-Q1(a)",
+     "B2-25-26-Q1(b)",
+     "B2-25-26-Q1(c)",
+     "E1-25-26-Q1",
+     "F1-24-25-Q1(b)",
+     "F1-24-25-Q1(c)"
+    ]
+   },
+   {
+    "topic": "Grammar Types & Basics",
+    "refs": [
+     "B2-25-26-Q1(d)"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "m2",
+  "topics": [
+   {
+    "topic": "DFA Design",
+    "refs": [
+     "B1-25-26-Q2(a)",
+     "B2-23-24-Q5",
+     "E1-25-26-Q2",
+     "E1-25-26-Q4(c)",
+     "F1-24-25-Q10(b)(ii)"
+    ]
+   },
+   {
+    "topic": "NFA Design",
+    "refs": [
+     "B1-25-26-Q2(b)",
+     "B2-23-24-Q2(a)",
+     "B2-25-26-Q2(a)",
+     "B2-25-26-Q2(b)"
+    ]
+   },
+   {
+    "topic": "ε-NFA → NFA Conversion",
+    "refs": [
+     "B1-23-24-Q3"
+    ]
+   },
+   {
+    "topic": "NFA → DFA Conversion",
+    "refs": [
+     "B1-25-26-Q3",
+     "B2-23-24-Q2(b)",
+     "E1-25-26-Q5"
+    ]
+   },
+   {
+    "topic": "DFA Minimization",
+    "refs": [
+     "B1-23-24-Q2",
+     "B2-23-24-Q3"
+    ]
+   },
+   {
+    "topic": "DFA Operations (Product, Complement, Reversal)",
+    "refs": [
+     "F1-24-25-Q10(a)"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "m3",
+  "topics": [
+   {
+    "topic": "Regular Expressions (Writing & Meaning)",
+    "refs": [
+     "B2-25-26-Q4(a)",
+     "B2-25-26-Q4(b)",
+     "B2-25-26-Q4(c)",
+     "B2-25-26-Q4(d)",
+     "B2-25-26-Q4(e)",
+     "E1-25-26-Q4(a)",
+     "E1-25-26-Q4(b)",
+     "F1-24-25-Q2(a)"
+    ]
+   },
+   {
+    "topic": "FA → Regular Expression (Arden’s, State Elimination)",
+    "refs": [
+     "B1-23-24-Q4",
+     "B1-25-26-Q4",
+     "E1-25-26-Q3"
+    ]
+   },
+   {
+    "topic": "Regular Expression → FA",
+    "refs": [
+     "B1-25-26-Q5(a)",
+     "B2-23-24-Q4(a)",
+     "B2-25-26-Q3",
+     "F1-24-25-Q2(b)"
+    ]
+   },
+   {
+    "topic": "Regular Grammar ↔ FA",
+    "refs": [
+     "B1-23-24-Q5(a)",
+     "B2-23-24-Q4(b)",
+     "B2-25-26-Q6(b)"
+    ]
+   },
+   {
+    "topic": "Pumping Lemma for Regular Languages",
+    "refs": [
+     "B1-23-24-Q5(b)",
+     "B1-25-26-Q5(b)"
+    ]
+   },
+   {
+    "topic": "Closure Properties of Regular Languages",
+    "refs": [
+     "F1-24-25-Q10(b)(i)"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "m4",
+  "topics": [
+   {
+    "topic": "CFG Construction",
+    "refs": [
+     "B1-25-26-Q7",
+     "B2-23-24-Q1(a)",
+     "B2-25-26-Q5(a)",
+     "B2-25-26-Q5(b)",
+     "E1-25-26-Q6"
+    ]
+   },
+   {
+    "topic": "Ambiguity, Derivations & Parse Trees",
+    "refs": [
+     "B1-23-24-Q6(a)",
+     "B2-23-24-Q7(b)",
+     "B2-25-26-Q6(a)"
+    ]
+   },
+   {
+    "topic": "CYK Algorithm",
+    "refs": [
+     "B1-23-24-Q7",
+     "B2-23-24-Q6",
+     "E1-25-26-Q7"
+    ]
+   },
+   {
+    "topic": "Simplification (Nullable, Unit, Useless)",
+    "refs": [
+     "B1-25-26-Q6(a)"
+    ]
+   },
+   {
+    "topic": "Chomsky Normal Form (CNF)",
+    "refs": [
+     "B1-23-24-Q6(b)",
+     "B1-25-26-Q6(b)",
+     "B2-23-24-Q7(a)"
+    ]
+   },
+   {
+    "topic": "Greibach Normal Form (GNF)",
+    "refs": [
+     "B1-25-26-Q6(c)",
+     "B2-25-26-Q7",
+     "F1-24-25-Q3",
+     "F1-24-25-Q7(a)"
+    ]
+   },
+   {
+    "topic": "Closure Properties & Pumping Lemma for CFL",
+    "refs": [
+     "F1-24-25-Q7(b)"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "m5",
+  "topics": [
+   {
+    "topic": "PDA Construction & Instantaneous Description",
+    "refs": [
+     "B1-23-24-Q8",
+     "B1-25-26-Q8",
+     "B2-23-24-Q8",
+     "B2-25-26-Q8",
+     "E1-25-26-Q8"
+    ]
+   },
+   {
+    "topic": "DPDA vs NPDA",
+    "refs": [
+     "F1-24-25-Q4"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "m6",
+  "topics": [
+   {
+    "topic": "TM as Acceptor (Language Recognition)",
+    "refs": [
+     "B1-23-24-Q9",
+     "B1-25-26-Q9(a)(i)",
+     "B2-23-24-Q11",
+     "E1-25-26-Q9(a)"
+    ]
+   },
+   {
+    "topic": "TM as Transducer (Computation)",
+    "refs": [
+     "B2-23-24-Q9",
+     "B2-25-26-Q9(b)",
+     "E1-25-26-Q9(b)",
+     "F1-24-25-Q5",
+     "F1-24-25-Q9(a)",
+     "F1-24-25-Q9(b)"
+    ]
+   },
+   {
+    "topic": "TM Types, Definitions, UTM & Halting Problem",
+    "refs": [
+     "B1-23-24-Q10",
+     "B1-25-26-Q9(a)(ii)",
+     "B1-25-26-Q9(b)",
+     "B2-23-24-Q10(a)",
+     "B2-25-26-Q9(a)"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "m7",
+  "topics": [
+   {
+    "topic": "Chomsky Hierarchy",
+    "refs": [
+     "B1-23-24-Q12",
+     "B1-25-26-Q10(a)",
+     "B2-25-26-Q1(e)",
+     "F1-24-25-Q8(b)"
+    ]
+   },
+   {
+    "topic": "Recursive & Recursively Enumerable Languages",
+    "refs": [
+     "B1-23-24-Q11",
+     "B2-23-24-Q12(a)",
+     "B2-25-26-Q10(a)(ii)",
+     "B2-25-26-Q10(b)(i)",
+     "E1-25-26-Q10(a)",
+     "F1-24-25-Q6(i)",
+     "F1-24-25-Q6(ii)",
+     "F1-24-25-Q6(iii)"
+    ]
+   },
+   {
+    "topic": "Decidability, Undecidability & PCP",
+    "refs": [
+     "B1-25-26-Q10(b)",
+     "B2-23-24-Q10(b)",
+     "B2-23-24-Q12(b)",
+     "B2-25-26-Q10(a)(i)",
+     "B2-25-26-Q10(b)(ii)",
+     "E1-25-26-Q10(b)",
+     "F1-24-25-Q8(a)"
+    ]
+   }
+  ]
+ }
+]

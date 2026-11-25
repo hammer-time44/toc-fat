@@ -1,0 +1,250 @@
+[
+ {
+  "id": "m1",
+  "title": "Introduction to Languages and Grammars",
+  "priority1": [
+   {
+    "topic": "Proof Techniques (Contrapositive, Induction)",
+    "importance": "High (3 asked) · Proof",
+    "priority": "High",
+    "link": "Proof Techniques (Contrapositive, Induction)"
+   },
+   {
+    "topic": "Alphabets, Strings & Language Operations",
+    "importance": "Very High (8 asked) · Theory",
+    "priority": "Very High",
+    "link": "Alphabets, Strings & Language Operations"
+   }
+  ],
+  "priority2": [
+   {
+    "topic": "Grammar Types & Basics",
+    "importance": "Medium (1 asked) · Theory",
+    "priority": "Medium",
+    "link": "Grammar Types & Basics"
+   }
+  ],
+  "hours": 4,
+  "note": "Syllabus: Recall on proof techniques in mathematics · Overview of computational models · Languages and grammars · Alphabets · Strings · Operations on languages · Overview on automata."
+ },
+ {
+  "id": "m2",
+  "title": "Finite State Automata",
+  "priority1": [
+   {
+    "topic": "DFA Design",
+    "importance": "Very High (5 asked) · Construction",
+    "priority": "Very High",
+    "link": "DFA Design"
+   },
+   {
+    "topic": "NFA Design",
+    "importance": "High (4 asked) · Construction",
+    "priority": "High",
+    "link": "NFA Design"
+   },
+   {
+    "topic": "NFA → DFA Conversion",
+    "importance": "High (3 asked) · Conversion",
+    "priority": "High",
+    "link": "NFA → DFA Conversion"
+   }
+  ],
+  "priority2": [
+   {
+    "topic": "ε-NFA → NFA Conversion",
+    "importance": "Medium (1 asked) · Conversion",
+    "priority": "Medium",
+    "link": "ε-NFA → NFA Conversion"
+   },
+   {
+    "topic": "DFA Minimization",
+    "importance": "Medium (2 asked) · Algorithm",
+    "priority": "Medium",
+    "link": "DFA Minimization"
+   },
+   {
+    "topic": "DFA Operations (Product, Complement, Reversal)",
+    "importance": "Medium (1 asked) · Construction",
+    "priority": "Medium",
+    "link": "DFA Operations (Product, Complement, Reversal)"
+   }
+  ],
+  "hours": 8,
+  "note": "Syllabus: Finite automata (FA) · DFA · NFA · NFA with ε-transitions · NFA without ε-transition, conversion of NFA to DFA · Equivalence of NFA and DFA · Minimization of DFA."
+ },
+ {
+  "id": "m3",
+  "title": "Regular Expressions and Languages",
+  "priority1": [
+   {
+    "topic": "Regular Expressions (Writing & Meaning)",
+    "importance": "Very High (8 asked) · Construction",
+    "priority": "Very High",
+    "link": "Regular Expressions (Writing & Meaning)"
+   },
+   {
+    "topic": "FA → Regular Expression (Arden’s, State Elimination)",
+    "importance": "High (3 asked) · Algorithm",
+    "priority": "High",
+    "link": "FA → Regular Expression (Arden’s, State Elimination)"
+   },
+   {
+    "topic": "Regular Expression → FA",
+    "importance": "High (4 asked) · Conversion",
+    "priority": "High",
+    "link": "Regular Expression → FA"
+   },
+   {
+    "topic": "Regular Grammar ↔ FA",
+    "importance": "High (3 asked) · Conversion",
+    "priority": "High",
+    "link": "Regular Grammar ↔ FA"
+   }
+  ],
+  "priority2": [
+   {
+    "topic": "Pumping Lemma for Regular Languages",
+    "importance": "Medium (2 asked) · Proof",
+    "priority": "Medium",
+    "link": "Pumping Lemma for Regular Languages"
+   },
+   {
+    "topic": "Closure Properties of Regular Languages",
+    "importance": "Medium (1 asked) · Theory",
+    "priority": "Medium",
+    "link": "Closure Properties of Regular Languages"
+   }
+  ],
+  "hours": 7,
+  "note": "Syllabus: Regular expression · FA and regular expressions: FA to regular expression and regular expression to FA · Pattern matching and regular expressions · Regular grammar and FA · Pumping lemma for regular languages · Closure properties of regular languages."
+ },
+ {
+  "id": "m4",
+  "title": "Context Free Grammars",
+  "priority1": [
+   {
+    "topic": "CFG Construction",
+    "importance": "Very High (5 asked) · Construction",
+    "priority": "Very High",
+    "link": "CFG Construction"
+   },
+   {
+    "topic": "Ambiguity, Derivations & Parse Trees",
+    "importance": "High (3 asked) · Proof",
+    "priority": "High",
+    "link": "Ambiguity, Derivations & Parse Trees"
+   },
+   {
+    "topic": "CYK Algorithm",
+    "importance": "High (3 asked) · Algorithm",
+    "priority": "High",
+    "link": "CYK Algorithm"
+   },
+   {
+    "topic": "Chomsky Normal Form (CNF)",
+    "importance": "High (3 asked) · Conversion",
+    "priority": "High",
+    "link": "Chomsky Normal Form (CNF)"
+   },
+   {
+    "topic": "Greibach Normal Form (GNF)",
+    "importance": "High (4 asked) · Conversion",
+    "priority": "High",
+    "link": "Greibach Normal Form (GNF)"
+   }
+  ],
+  "priority2": [
+   {
+    "topic": "Simplification (Nullable, Unit, Useless)",
+    "importance": "Medium (1 asked) · Conversion",
+    "priority": "Medium",
+    "link": "Simplification (Nullable, Unit, Useless)"
+   },
+   {
+    "topic": "Closure Properties & Pumping Lemma for CFL",
+    "importance": "Medium (1 asked) · Proof",
+    "priority": "Medium",
+    "link": "Closure Properties & Pumping Lemma for CFL"
+   }
+  ],
+  "hours": 7,
+  "note": "Syllabus: CFG · Derivations · Parse trees · Ambiguity in CFG · CYK algorithm · Simplification of CFG: elimination of useless symbols, unit productions, null productions · Normal forms for CFG: CNF and GNF · Pumping lemma for CFL · Closure properties of CFL."
+ },
+ {
+  "id": "m5",
+  "title": "Pushdown Automata",
+  "priority1": [
+   {
+    "topic": "PDA Construction & Instantaneous Description",
+    "importance": "Very High (5 asked) · Construction",
+    "priority": "Very High",
+    "link": "PDA Construction & Instantaneous Description"
+   }
+  ],
+  "priority2": [
+   {
+    "topic": "DPDA vs NPDA",
+    "importance": "Medium (1 asked) · Theory",
+    "priority": "Medium",
+    "link": "DPDA vs NPDA"
+   }
+  ],
+  "hours": 5,
+  "note": "Syllabus: Definition of the pushdown automata · Languages of a pushdown automata · Power of non-deterministic pushdown automata and deterministic pushdown automata."
+ },
+ {
+  "id": "m6",
+  "title": "Turing Machine",
+  "priority1": [
+   {
+    "topic": "TM as Acceptor (Language Recognition)",
+    "importance": "High (4 asked) · Construction",
+    "priority": "High",
+    "link": "TM as Acceptor (Language Recognition)"
+   },
+   {
+    "topic": "TM as Transducer (Computation)",
+    "importance": "Very High (6 asked) · Construction",
+    "priority": "Very High",
+    "link": "TM as Transducer (Computation)"
+   },
+   {
+    "topic": "TM Types, Definitions, UTM & Halting Problem",
+    "importance": "Very High (5 asked) · Theory",
+    "priority": "Very High",
+    "link": "TM Types, Definitions, UTM & Halting Problem"
+   }
+  ],
+  "priority2": [],
+  "hours": 6,
+  "note": "Syllabus: Turing machines as acceptor and transducer · Multi head and multi tape Turing machines · Universal Turing machine · The halting problem · Turing-Church thesis."
+ },
+ {
+  "id": "m7",
+  "title": "Recursive and Recursively Enumerable Languages",
+  "priority1": [
+   {
+    "topic": "Chomsky Hierarchy",
+    "importance": "High (4 asked) · Theory",
+    "priority": "High",
+    "link": "Chomsky Hierarchy"
+   },
+   {
+    "topic": "Recursive & Recursively Enumerable Languages",
+    "importance": "Very High (8 asked) · Theory + Proof",
+    "priority": "Very High",
+    "link": "Recursive & Recursively Enumerable Languages"
+   },
+   {
+    "topic": "Decidability, Undecidability & PCP",
+    "importance": "Very High (7 asked) · Theory + Proof",
+    "priority": "Very High",
+    "link": "Decidability, Undecidability & PCP"
+   }
+  ],
+  "priority2": [],
+  "hours": 6,
+  "note": "Syllabus: Recursive and recursively enumerable languages · Language that is not recursively enumerable (RE) · Computable functions · Chomsky hierarchy · Undecidable problems · Post’s Correspondence Problem."
+ }
+]

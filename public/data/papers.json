@@ -1,0 +1,1696 @@
+[
+ {
+  "id": "B1-23-24",
+  "exam": "Final Assessment Test – May 2024",
+  "course": "BCSE304L - Theory of Computation",
+  "slot": "B1+TB1",
+  "note": "Answer any TEN questions · 10 × 10 = 100 Marks",
+  "pages": 3,
+  "questions": [
+   {
+    "number": 1,
+    "pg": 1,
+    "y": 0.3,
+    "parts": [
+     {
+      "label": "a",
+      "text": "If x+y is an even number, then prove that x and y are of same parity (even-even or odd-odd) using contra-positive.",
+      "co": "",
+      "bl": "",
+      "marks": "4",
+      "modules": [
+       "m1"
+      ]
+     },
+     {
+      "label": "b",
+      "text": "L1 = aⁿbᵐ and L2 = bᵐ, where n, m ≥ 2. Find (L1 ∩ L2)² and (L1 ∪ L2)²",
+      "co": "",
+      "bl": "",
+      "marks": "6",
+      "modules": [
+       "m1"
+      ],
+      "and": true
+     }
+    ]
+   },
+   {
+    "number": 2,
+    "pg": 1,
+    "y": 0.39,
+    "parts": [
+     {
+      "label": "",
+      "text": "Minimize the following DFA using table filling method\n{{fig:B1-23-24-fig2}}",
+      "co": "",
+      "bl": "",
+      "marks": "10",
+      "modules": [
+       "m2"
+      ]
+     }
+    ]
+   },
+   {
+    "number": 3,
+    "pg": 1,
+    "y": 0.78,
+    "parts": [
+     {
+      "label": "",
+      "text": "Convert the following NFA with epsilon moves to an equivalent NFA without epsilon moves where the starting state is q0 and final state is q2.\n| States/input | ε | a | b | c |\n| q0 | Φ | {q0} | {q1} | {q2} |\n| q1 | {q0} | {q1} | {q2} | Φ |\n| q2 | {q1} | {q2} | Φ | {q0} |",
+      "co": "",
+      "bl": "",
+      "marks": "10",
+      "modules": [
+       "m2"
+      ]
+     }
+    ]
+   },
+   {
+    "number": 4,
+    "pg": 2,
+    "y": 0.1,
+    "parts": [
+     {
+      "label": "",
+      "text": "Derive the regular expression from the below DFA using Ardens and State elimination method.\n{{fig:B1-23-24-fig4}}",
+      "co": "",
+      "bl": "",
+      "marks": "10",
+      "modules": [
+       "m3"
+      ]
+     }
+    ]
+   },
+   {
+    "number": 5,
+    "pg": 2,
+    "y": 0.31,
+    "parts": [
+     {
+      "label": "a",
+      "text": "Convert the given finite state automata accepting the language L = {n0(w) mod 2 = 0 and n1(w) mod 2 = 0 where n0(w) denotes the number of 0’s in w and n1(w) denotes the number 1’s in w} to an equivalent regular grammar. Where the start state is A.\n{{fig:B1-23-24-fig5}}",
+      "co": "",
+      "bl": "",
+      "marks": "5",
+      "modules": [
+       "m3"
+      ]
+     },
+     {
+      "label": "b",
+      "text": "By using pumping lemma, prove that the following language is not regular\nL = {aⁿbˡaᵏ | n = l or l ≠ k}",
+      "co": "",
+      "bl": "",
+      "marks": "5",
+      "modules": [
+       "m3"
+      ],
+      "and": true,
+      "pg": 2,
+      "y": 0.62
+     }
+    ]
+   },
+   {
+    "number": 6,
+    "pg": 2,
+    "y": 0.66,
+    "parts": [
+     {
+      "label": "a",
+      "text": "Prove the context free Grammar, G is having ambiguity for the string w = aaaabbbb, (S is the start symbol).\nS->ASB | BSA | AB | BA\nA->Aa | a\nB->Bb | b",
+      "co": "",
+      "bl": "",
+      "marks": "5",
+      "modules": [
+       "m4"
+      ]
+     },
+     {
+      "label": "b",
+      "text": "Convert the given context free grammar G, into an equivalent context free grammar G′ in Chomsky Normal Form (CNF), where the start symbol is A.\nA→ BAZ\nB→ aBA | a | ε\nZ→ AbA | B | bb",
+      "co": "",
+      "bl": "",
+      "marks": "5",
+      "modules": [
+       "m4"
+      ],
+      "and": true,
+      "pg": 2,
+      "y": 0.81
+     }
+    ]
+   },
+   {
+    "number": 7,
+    "pg": 3,
+    "y": 0.1,
+    "parts": [
+     {
+      "label": "",
+      "text": "Check the membership for the string w = babab by using CYK algorithm for the given grammar, where S is the start symbol.\nS->AC | CB\nA->CA | a\nB->AB | b\nC->CB | b",
+      "co": "",
+      "bl": "",
+      "marks": "10",
+      "modules": [
+       "m4"
+      ]
+     }
+    ]
+   },
+   {
+    "number": 8,
+    "pg": 3,
+    "y": 0.25,
+    "parts": [
+     {
+      "label": "",
+      "text": "Construct a PDA for the given language L = {aⁿbⁿ⁺ᵐcᵐ | n,m ≥ 1} and show the moves made by the PDA for the following strings (a) aabbbbcc (b) abc.",
+      "co": "",
+      "bl": "",
+      "marks": "10",
+      "modules": [
+       "m5"
+      ]
+     }
+    ]
+   },
+   {
+    "number": 9,
+    "pg": 3,
+    "y": 0.3,
+    "parts": [
+     {
+      "label": "",
+      "text": "Construct a Turing machine for the language L = {aⁿbⁿcⁿ | n ≥ 1} and show the ID of the Turing machine of the string from abc to a² b² c².",
+      "co": "",
+      "bl": "",
+      "marks": "10",
+      "modules": [
+       "m6"
+      ]
+     }
+    ]
+   },
+   {
+    "number": 10,
+    "pg": 3,
+    "y": 0.36,
+    "parts": [
+     {
+      "label": "",
+      "text": "Discuss any four types of TMs focusing on the transition function with a sample transition rule. Draw necessary diagrams at the required places.",
+      "co": "",
+      "bl": "",
+      "marks": "10",
+      "modules": [
+       "m6"
+      ]
+     }
+    ]
+   },
+   {
+    "number": 11,
+    "pg": 3,
+    "y": 0.41,
+    "parts": [
+     {
+      "label": "",
+      "text": "Discuss\n(i) Any two closure properties where recursive languages are closed\n(ii) Any two closure properties where recursively enumerable languages are not closed.",
+      "co": "",
+      "bl": "",
+      "marks": "10",
+      "modules": [
+       "m7"
+      ]
+     }
+    ]
+   },
+   {
+    "number": 12,
+    "pg": 3,
+    "y": 0.51,
+    "parts": [
+     {
+      "label": "",
+      "text": "Define Chomsky hierarchy of grammars with suitable examples and their corresponding machines.",
+      "co": "",
+      "bl": "",
+      "marks": "10",
+      "modules": [
+       "m7"
+      ]
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "id": "B2-23-24",
+  "exam": "Final Assessment Test – May 2024",
+  "course": "BCSE304L - Theory of Computation",
+  "slot": "B2+TB2",
+  "note": "Answer any TEN questions · 10 × 10 = 100 Marks",
+  "pages": 3,
+  "questions": [
+   {
+    "number": 1,
+    "pg": 1,
+    "y": 0.29,
+    "parts": [
+     {
+      "label": "a",
+      "text": "Construct a Context Free Grammar for the following languages:\ni) L = { aᵐbⁿ | n = 2m, m, n ≥ 1}\nii) L = { aⁿbᵐcᵏ | k = |n-m|, n, m ≥ 1}",
+      "co": "",
+      "bl": "",
+      "marks": "6",
+      "modules": [
+       "m4"
+      ]
+     },
+     {
+      "label": "b",
+      "text": "Use induction on n to show that |uⁿ| = n |u| for all strings u and all n.",
+      "co": "",
+      "bl": "",
+      "marks": "4",
+      "modules": [
+       "m1"
+      ],
+      "and": true,
+      "pg": 1,
+      "y": 0.38
+     }
+    ]
+   },
+   {
+    "number": 2,
+    "pg": 1,
+    "y": 0.43,
+    "parts": [
+     {
+      "label": "a",
+      "text": "Construct NFA over the alphabet Σ = {a,b} which accepts all strings whose length is divisible by 5.",
+      "co": "",
+      "bl": "",
+      "marks": "5",
+      "modules": [
+       "m2"
+      ]
+     },
+     {
+      "label": "b",
+      "text": "For the constructed NFA in Question 2a, construct an equivalent DFA.",
+      "co": "",
+      "bl": "",
+      "marks": "5",
+      "modules": [
+       "m2"
+      ],
+      "and": true,
+      "pg": 1,
+      "y": 0.48
+     }
+    ]
+   },
+   {
+    "number": 3,
+    "pg": 1,
+    "y": 0.52,
+    "parts": [
+     {
+      "label": "",
+      "text": "Construct a Minimized DFA using Table Filling Method\n{{fig:B2-23-24-fig3}}",
+      "co": "",
+      "bl": "",
+      "marks": "10",
+      "modules": [
+       "m2"
+      ]
+     }
+    ]
+   },
+   {
+    "number": 4,
+    "pg": 2,
+    "y": 0.07,
+    "parts": [
+     {
+      "label": "a",
+      "text": "Consider the regular expression\nR = (aa)* + ba⁺ + (ab)*\nConstruct an NFA for the above regular expression.",
+      "co": "",
+      "bl": "",
+      "marks": "5",
+      "modules": [
+       "m3"
+      ]
+     },
+     {
+      "label": "b",
+      "text": "Construct a regular grammar G, for the language generated by the regular expression aa*(ab/a)*.",
+      "co": "",
+      "bl": "",
+      "marks": "5",
+      "modules": [
+       "m3"
+      ],
+      "and": true
+     }
+    ]
+   },
+   {
+    "number": 5,
+    "pg": 2,
+    "y": 0.24,
+    "parts": [
+     {
+      "label": "",
+      "text": "Construct a DFA for the following language over {a,b}.\nL = {w | w does not contain substring aa or bb}.\nFrom the obtained DFA, use any appropriate method and derive the corresponding regular expression.",
+      "co": "",
+      "bl": "",
+      "marks": "10",
+      "modules": [
+       "m2",
+       "m3"
+      ]
+     }
+    ]
+   },
+   {
+    "number": 6,
+    "pg": 2,
+    "y": 0.36,
+    "parts": [
+     {
+      "label": "",
+      "text": "Determine whether the string w = He eats a fish with a fork is in the language generated by the given grammar G, using the CYK algorithm.\nG = {\nS→ NP VP\nVP→ VP PP | V NP | eats\nPP → P NP\nNP→ Det N | He\nV→ eats\nP→ with\nN → fish | fork\nDet → a\n}",
+      "co": "",
+      "bl": "",
+      "marks": "10",
+      "modules": [
+       "m4"
+      ]
+     }
+    ]
+   },
+   {
+    "number": 7,
+    "pg": 2,
+    "y": 0.68,
+    "parts": [
+     {
+      "label": "a",
+      "text": "Find an equivalent grammar in CNF for the given grammar.\nG = {(S,A,B),(a,b),(S→ ASB | ε, A→aAS | a, B→SbS | A | bb), S}",
+      "co": "",
+      "bl": "",
+      "marks": "6",
+      "modules": [
+       "m4"
+      ]
+     },
+     {
+      "label": "b",
+      "text": "Check whether the following grammar is ambiguous or not. Show the derivation steps. K is the start symbol.\nK → QK | ε, Q → Qa | aQb | ab",
+      "co": "",
+      "bl": "",
+      "marks": "4",
+      "modules": [
+       "m4"
+      ],
+      "and": true,
+      "pg": 2,
+      "y": 0.75
+     }
+    ]
+   },
+   {
+    "number": 8,
+    "pg": 2,
+    "y": 0.84,
+    "parts": [
+     {
+      "label": "",
+      "text": "Construct a Pushdown Automata (PDA) that accepts the language L = {aⁿbᵐ⁺ⁿcᵐ : n ≥ 0, m ≥ 1} by empty stack method. Give the Instantaneous description for the string aaabbbbbcc.",
+      "co": "",
+      "bl": "",
+      "marks": "10",
+      "modules": [
+       "m5"
+      ]
+     }
+    ]
+   },
+   {
+    "number": 9,
+    "pg": 3,
+    "y": 0.16,
+    "parts": [
+     {
+      "label": "",
+      "text": "Design a Turing Machine transducer that takes the input w ∈ {a,b}⁺ and produces a copy of it as an output. For example, if w = aba, then the output will be abaaba.",
+      "co": "",
+      "bl": "",
+      "marks": "10",
+      "modules": [
+       "m6"
+      ]
+     }
+    ]
+   },
+   {
+    "number": 10,
+    "pg": 3,
+    "y": 0.23,
+    "parts": [
+     {
+      "label": "a",
+      "text": "For an Universal Turing machine, obtain the code for\n<M, 1010> where\nM = ({q1, q2, q3}, {0,1}, {0, 1, B}, δ, q, B, {q2}) have moves\nδ (q1, 1) = (q3, 0, R)\nδ (q3, 0) = (q1, 1, R)\nδ (q3, 1) = (q2, 0, R)\nδ (q3, B) = (q3, 1, L)",
+      "co": "",
+      "bl": "",
+      "marks": "6",
+      "modules": [
+       "m6"
+      ]
+     },
+     {
+      "label": "b",
+      "text": "Does PCP with two lists x = {b, bab3, ba} and y = {b3, ba, a} have a solution? Justify.",
+      "co": "",
+      "bl": "",
+      "marks": "4",
+      "modules": [
+       "m7"
+      ],
+      "and": true,
+      "pg": 3,
+      "y": 0.36
+     }
+    ]
+   },
+   {
+    "number": 11,
+    "pg": 3,
+    "y": 0.41,
+    "parts": [
+     {
+      "label": "",
+      "text": "Construct a Turing machine that will accept the language\nL = {aⁿbᵐaⁿ⁺ᵐ : n ≥ 0, m ≥ 1} over the alphabet Σ = {a, b}.",
+      "co": "",
+      "bl": "",
+      "marks": "10",
+      "modules": [
+       "m6"
+      ]
+     }
+    ]
+   },
+   {
+    "number": 12,
+    "pg": 3,
+    "y": 0.47,
+    "parts": [
+     {
+      "label": "a",
+      "text": "Discuss recursive languages and recursively enumerable languages.",
+      "co": "",
+      "bl": "",
+      "marks": "4",
+      "modules": [
+       "m7"
+      ]
+     },
+     {
+      "label": "b",
+      "text": "Let G1 be any unrestricted grammar, and G2 be any regular grammar. Show that the problem L(G1) ∩ L(G2) = Ø is undecidable.",
+      "co": "",
+      "bl": "",
+      "marks": "6",
+      "modules": [
+       "m7"
+      ],
+      "and": true,
+      "pg": 3,
+      "y": 0.49
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "id": "F1-24-25",
+  "exam": "Final Assessment Test – April 2025",
+  "course": "BCSE304L - Theory of Computation",
+  "slot": "F1+TF1",
+  "note": "Answer ALL questions · 10 × 10 = 100 Marks",
+  "pages": 3,
+  "questions": [
+   {
+    "number": 1,
+    "pg": 1,
+    "y": 0.26,
+    "parts": [
+     {
+      "label": "a",
+      "text": "Let L1 = { n² % 3 = 0 and n ∈ Z }, L2 = { n % 3 = 0 and n ∈ Z }. (Note: % is modulo operator). Prove by contrapositive, “If L1 then L2”.",
+      "co": "",
+      "bl": "",
+      "marks": "6",
+      "modules": [
+       "m1"
+      ]
+     },
+     {
+      "label": "b",
+      "text": "Let Σ = { #, $, & } be an alphabet. How many distinct strings of length 5 can be formed over Σ.",
+      "co": "",
+      "bl": "",
+      "marks": "2",
+      "modules": [
+       "m1"
+      ],
+      "and": true,
+      "pg": 1,
+      "y": 0.32
+     },
+     {
+      "label": "c",
+      "text": "Let Σ = {a,b} and consider the language\nL1 = { w ∈ Σ* | w begins with a and |w| >= 3} and\nL1 − L2 = {aba, abb}\nDetermine one possible definition for the language L2 (using set builder notation or formal description) such that L1 − L2 is satisfied.",
+      "co": "",
+      "bl": "",
+      "marks": "2",
+      "modules": [
+       "m1"
+      ],
+      "and": true,
+      "pg": 1,
+      "y": 0.38
+     }
+    ]
+   },
+   {
+    "number": 2,
+    "pg": 1,
+    "y": 0.52,
+    "parts": [
+     {
+      "label": "a",
+      "text": "Write a Regular Expression for a language that cannot have two consecutive a’s together over Σ = {a,b}",
+      "co": "",
+      "bl": "",
+      "marks": "3",
+      "modules": [
+       "m3"
+      ]
+     },
+     {
+      "label": "b",
+      "text": "Based on the above regular expression which you obtained in the Question No. 2. (a), convert it into Non-Deterministic Finite Automata.",
+      "co": "",
+      "bl": "",
+      "marks": "7",
+      "modules": [
+       "m3"
+      ],
+      "and": true,
+      "pg": 1,
+      "y": 0.59
+     }
+    ]
+   },
+   {
+    "number": 3,
+    "pg": 1,
+    "y": 0.66,
+    "parts": [
+     {
+      "label": "",
+      "text": "Convert the following Context Free Grammar (CFG) into an equivalent Greibach Normal Form (GNF). Also prove the string “abab” is derivable in 4 steps of Right Most Derivation via the resultant GNF.\nS→SS | aSb | ab\nS is the start symbol of the CFG.",
+      "co": "",
+      "bl": "",
+      "marks": "10",
+      "modules": [
+       "m4"
+      ]
+     }
+    ]
+   },
+   {
+    "number": 4,
+    "pg": 1,
+    "y": 0.81,
+    "parts": [
+     {
+      "label": "",
+      "text": "Design a Push Down Automata (PDA) for\nL = { aⁱ bʲ cᵏ dˡ | i==k or j==l , i,j,k,l > 0} and justify whether your obtained PDA is deterministic (DPDA) or non-deterministic (NPDA)?",
+      "co": "",
+      "bl": "",
+      "marks": "10",
+      "modules": [
+       "m5"
+      ]
+     }
+    ]
+   },
+   {
+    "number": 5,
+    "pg": 2,
+    "y": 0.06,
+    "parts": [
+     {
+      "label": "",
+      "text": "Design a Turing Machine (TM) that performs the following operation over Σ = {0,1}. Also briefly discuss about your idea for constructing transition rules and explain how you process example 3 or example 4.\nCopy Paste operation\nFor Example 1 – Input : 0011\nOutput : 00110011\nExample 2 – Input: 010010\nOutput: 010010010010\nExample 3 – Input: 00\nOutput: 0000\nExample 4 – Input: 111\nOutput: 111111",
+      "co": "",
+      "bl": "",
+      "marks": "10",
+      "modules": [
+       "m6"
+      ]
+     }
+    ]
+   },
+   {
+    "number": 6,
+    "pg": 2,
+    "y": 0.34,
+    "parts": [
+     {
+      "label": "i",
+      "text": "Either Prove or Disprove the following statements:\ni. If L and L̄ are Recursively Enumerable, then both languages are recursive",
+      "co": "",
+      "bl": "",
+      "marks": "3",
+      "modules": [
+       "m7"
+      ]
+     },
+     {
+      "label": "ii",
+      "text": "If L is recursive, then L̄ is also recursive.",
+      "co": "",
+      "bl": "",
+      "marks": "4",
+      "modules": [
+       "m7"
+      ],
+      "and": true
+     },
+     {
+      "label": "iii",
+      "text": "If L and L̄ are Recursive, then both languages are recursively Enumerable.",
+      "co": "",
+      "bl": "",
+      "marks": "3",
+      "modules": [
+       "m7"
+      ],
+      "and": true
+     }
+    ]
+   },
+   {
+    "number": 7,
+    "pg": 2,
+    "y": 0.45,
+    "parts": [
+     {
+      "label": "a",
+      "text": "A student X derives a string (w) of length K from Chomsky Normal Form (CNF). An another student Y derives the same string (w) of length K via Greibach Normal Form (GNF). Who would derive the string w quickly? X or Y? Justify.",
+      "co": "",
+      "bl": "",
+      "marks": "3",
+      "modules": [
+       "m4"
+      ]
+     },
+     {
+      "label": "b",
+      "text": "Let L = {w.wᴿ | w ∈ {a,b}*} is a context Free Language (CFL). (Note: wᴿ means reversal of w). Answer the following with proper justification.\ni. If you complement L, will L̄ be also a CFL?\nii. If you reverse L, will Lᴿ be not a CFL?\niii. If you perform Kleene closure over L, will L* be not a CFL?",
+      "co": "",
+      "bl": "",
+      "marks": "7",
+      "modules": [
+       "m4"
+      ],
+      "and": true,
+      "pg": 2,
+      "y": 0.55
+     }
+    ]
+   },
+   {
+    "number": 8,
+    "pg": 2,
+    "y": 0.7,
+    "parts": [
+     {
+      "label": "a",
+      "text": "Let us say a problem P1 is given to you. You need to find whether P1 is decidable or not. How do you find it? Suppose the given problem P1 is an instance of below-mentioned Post Correspondence Problem (PCP), what is your stand in it?\nList A: 1, 10111, 10 and List B: 111, 10, 0",
+      "co": "",
+      "bl": "",
+      "marks": "6",
+      "modules": [
+       "m7"
+      ]
+     },
+     {
+      "label": "b",
+      "text": "Draw Chomskian Hierarchy and interpret the relationship among grammars, languages and automata from the diagram.",
+      "co": "",
+      "bl": "",
+      "marks": "4",
+      "modules": [
+       "m7"
+      ],
+      "and": true,
+      "pg": 2,
+      "y": 0.85
+     }
+    ]
+   },
+   {
+    "number": 9,
+    "pg": 3,
+    "y": 0.02,
+    "parts": [
+     {
+      "label": "a",
+      "text": "Design a Turing Machine TM that computes\nf(m,n) = m − n if m > n; otherwise blank\nWhere m,n are integers over unary representation of Σ = {0}.\nAlso compute Instantaneous Description (ID) for f(0000,00) and f(00,000).",
+      "co": "",
+      "bl": "",
+      "marks": "10",
+      "modules": [
+       "m6"
+      ]
+     },
+     {
+      "label": "b",
+      "text": "Design a Turing Machine for unary to ternary (Base 3) convertor.\nFor Example 1 - Input: 00000\nOutput: 12\nExample 2 – Input: 000\nOutput: 10\nExample 3 – Input: 000000000000000\nOutput: 120",
+      "co": "",
+      "bl": "",
+      "marks": "10",
+      "modules": [
+       "m6"
+      ],
+      "pg": 3,
+      "y": 0.23
+     }
+    ]
+   },
+   {
+    "number": 10,
+    "pg": 3,
+    "y": 0.42,
+    "parts": [
+     {
+      "label": "a",
+      "text": "Let L1 = { w | length of w is not even} and L2 = { w | length of w is divisible by 3} over Σ = {0,1}. Let M1 and M2 are the corresponding Deterministic Finite Automata (DFA) for L1 and L2.\nFind\ni) M1 x M2 (means cross product of M1 and M2. That means DFA accepting L1 ∩ L2).\nii) Complementation of M1 x M2.\niii) Reversal of M1 x M2.",
+      "co": "",
+      "bl": "",
+      "marks": "10",
+      "modules": [
+       "m2"
+      ]
+     },
+     {
+      "label": "b(i)",
+      "text": "Let M = (Q, Σ, δ, q0, F) be a Deterministic Finite Automata (DFA)\nStatement 1: If you reverse M, the result automata (Mᴿ) is either DFA or Non-Deterministic Finite Automata (NFA)\nStatement 2: If you complement a DFA, the resultant language is also complemented.\nStatement 3: If you complement a NFA, the resultant language need to be complemented always.\nAnalyse the truthness of Statement 1, 2 and 3 and justify your answer.",
+      "co": "",
+      "bl": "",
+      "marks": "5",
+      "modules": [
+       "m3"
+      ],
+      "pg": 3,
+      "y": 0.63
+     },
+     {
+      "label": "b(ii)",
+      "text": "Let us assume the length of a string is n. If so, how many states are required for minimized DFA that accepts the following:\n• Exactly n length strings\n• Atleast n length strings\n• Atmost n length strings",
+      "co": "",
+      "bl": "",
+      "marks": "5",
+      "modules": [
+       "m2"
+      ],
+      "and": true,
+      "pg": 3,
+      "y": 0.85
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "id": "B1-25-26",
+  "exam": "Final Assessment Test – April 2026",
+  "course": "BCSE304L - Theory of Computation",
+  "slot": "B1+TB1",
+  "note": "Answer ALL questions · 10 × 10 = 100 Marks",
+  "pages": 3,
+  "questions": [
+   {
+    "number": 1,
+    "pg": 1,
+    "y": 0.42,
+    "parts": [
+     {
+      "label": "",
+      "text": "Consider the languages L1 = {a, ab, ba} and L2 = {b, aa} defined over the alphabet Σ = {a, b}. Construct the languages obtained by performing the following operations:\na) L1L2\nb) L2L1\nc) L1³\nd) L1 ∪ L2\ne) L1 ∩ L2\nAlso, analyze the results obtained and determine which operation produces the maximum number of strings and which operation produces the minimum number of strings. Justify your answer based on the properties of language operations.",
+      "co": "CO4",
+      "bl": "BL3",
+      "marks": "10",
+      "modules": [
+       "m1"
+      ]
+     }
+    ]
+   },
+   {
+    "number": 2,
+    "pg": 1,
+    "y": 0.71,
+    "parts": [
+     {
+      "label": "a",
+      "text": "Consider the language L over the alphabet Σ = {0,1} such that, L = {w = t101 | t ∈ Σ*}. That is, the language L consists of all binary strings (w) that end with 101. Construct the Deterministic Finite Automata (DFA) with transition table and identify the accepting state.",
+      "co": "CO2",
+      "bl": "BL3",
+      "marks": "5",
+      "modules": [
+       "m2"
+      ]
+     },
+     {
+      "label": "b",
+      "text": "Construct the Non-deterministic Finite Automata (NFA) over the alphabet Σ = {a,b} that accepts the language L = { w | w contains the substring “abba” or “bab” }.",
+      "co": "CO2",
+      "bl": "BL3",
+      "marks": "5",
+      "modules": [
+       "m2"
+      ],
+      "and": true,
+      "pg": 2,
+      "y": 0.07
+     }
+    ]
+   },
+   {
+    "number": 3,
+    "pg": 2,
+    "y": 0.16,
+    "parts": [
+     {
+      "label": "",
+      "text": "An NFA P is given by (Q, {0, 1}, δ, p0, F) where Q = {p0, p1, p2, p3, p4, p5, p6}, F = {p4, p6} and the transition function δ is given below.\n| δ | 0 | 1 | ε |\n| p0 | {p0} | {p0, p1} | {p2} |\n| p1 | {p3} | {p2} | - |\n| p2 | {p4} | - | - |\n| p3 | - | {p5} | {p4} |\n| p4 | {p4} | - | - |\n| p5 | - | {p6} | - |\n| p6 | {p3} | - | - |\nFind a DFA which is equivalent to the NFA P. Also say, whether the DFA is powerful than NFA. Justify your answer.",
+      "co": "CO2",
+      "bl": "BL3",
+      "marks": "10",
+      "modules": [
+       "m2"
+      ]
+     }
+    ]
+   },
+   {
+    "number": 4,
+    "pg": 2,
+    "y": 0.56,
+    "parts": [
+     {
+      "label": "",
+      "text": "Given a finite automaton, evaluate its transition behaviour and systematically derive a regular expression that generates the same language. Discuss the steps involved and validate the correctness of the expression.\n{{fig:B1-25-26-fig4}}",
+      "co": "CO2",
+      "bl": "BL5",
+      "marks": "10",
+      "modules": [
+       "m3"
+      ]
+     }
+    ]
+   },
+   {
+    "number": 5,
+    "pg": 2,
+    "y": 0.82,
+    "parts": [
+     {
+      "label": "a",
+      "text": "Convert the regular expression (a + b)*aba into Non-deterministic Finite Automata (NFA).",
+      "co": "CO2",
+      "bl": "BL3",
+      "marks": "5",
+      "modules": [
+       "m3"
+      ]
+     },
+     {
+      "label": "b",
+      "text": "Prove that the given language L = {a²ⁿbⁿaⁿ | n ≥ 0} is regular or not.",
+      "co": "CO2",
+      "bl": "BL3",
+      "marks": "5",
+      "modules": [
+       "m3"
+      ],
+      "and": true,
+      "pg": 2,
+      "y": 0.87
+     }
+    ]
+   },
+   {
+    "number": 6,
+    "pg": 3,
+    "y": 0.06,
+    "parts": [
+     {
+      "label": "a",
+      "text": "Given the grammar\nS → ABA | B | ε\nA → 00 | ε\nB → 11\nAnalyze the grammar and determine the nullable variables and unit productions. Explain how these productions influence the structure of the generated language.",
+      "co": "CO2",
+      "bl": "BL4",
+      "marks": "",
+      "modules": [
+       "m4"
+      ]
+     },
+     {
+      "label": "b",
+      "text": "Transform the grammar into an equivalent grammar in Chomsky Normal Form (CNF) while preserving the language generated by the original grammar.",
+      "co": "CO2",
+      "bl": "BL4",
+      "marks": "",
+      "modules": [
+       "m4"
+      ],
+      "and": true
+     },
+     {
+      "label": "c",
+      "text": "Further convert the CNF grammar into Greibach Normal Form (GNF).",
+      "co": "CO2",
+      "bl": "BL4",
+      "marks": "",
+      "modules": [
+       "m4"
+      ],
+      "and": true
+     }
+    ]
+   },
+   {
+    "number": 7,
+    "pg": 3,
+    "y": 0.32,
+    "parts": [
+     {
+      "label": "",
+      "text": "Construct a context-free grammar (CFG) for the language L = {aⁱbʲcᵏ | i,j,k ≥ 0 and i = j or j = k}. Construct the CFG for the language, explain how the grammar handles the two different conditions and provide the leftmost derivation and parse tree for a valid string.",
+      "co": "CO3",
+      "bl": "BL6",
+      "marks": "10",
+      "modules": [
+       "m4"
+      ]
+     }
+    ]
+   },
+   {
+    "number": 8,
+    "pg": 3,
+    "y": 0.42,
+    "parts": [
+     {
+      "label": "",
+      "text": "Construct the pushdown automata (PDA) which accepts the language L = {a²ᵐbⁿcⁿd²ᵐ | m, n ≥ 0}. Give all the specifications of the PDA and the instantaneous description for any one of the strings accepted by the language.",
+      "co": "CO3",
+      "bl": "BL6",
+      "marks": "10",
+      "modules": [
+       "m5"
+      ]
+     }
+    ]
+   },
+   {
+    "number": 9,
+    "pg": 3,
+    "y": 0.52,
+    "parts": [
+     {
+      "label": "a(i)",
+      "text": "Design of a Turing TM that accepts the language,\nL = {aⁿb²ⁿ | n ≥ 1}",
+      "co": "CO1",
+      "bl": "BL4",
+      "marks": "5",
+      "modules": [
+       "m6"
+      ]
+     },
+     {
+      "label": "a(ii)",
+      "text": "Analyse different types of Turing Machine (TM).",
+      "co": "CO1",
+      "bl": "BL4",
+      "marks": "5",
+      "modules": [
+       "m6"
+      ],
+      "and": true
+     },
+     {
+      "label": "b",
+      "text": "Analyze the Turing Machine Halting Problem and discuss, with suitable scenarios, why it cannot be solved by any Turing Machine.",
+      "co": "CO1",
+      "bl": "BL4",
+      "marks": "10",
+      "modules": [
+       "m6"
+      ],
+      "pg": 3,
+      "y": 0.62
+     }
+    ]
+   },
+   {
+    "number": 10,
+    "pg": 3,
+    "y": 0.66,
+    "parts": [
+     {
+      "label": "a",
+      "text": "Construct and explain the Chomsky Hierarchy by describing the different types of languages in order, their corresponding automata and the general form of their grammar rules. Analyse how the increase in computational power affects the types of languages that can be represented with suitable reasoning.",
+      "co": "CO1",
+      "bl": "BL4",
+      "marks": "10",
+      "modules": [
+       "m7"
+      ]
+     },
+     {
+      "label": "b",
+      "text": "Critically analyze the Post Correspondence Problem and illustrate, with suitable examples, how it leads to undecidability in formal language theory.",
+      "co": "CO1",
+      "bl": "BL4",
+      "marks": "10",
+      "modules": [
+       "m7"
+      ],
+      "pg": 3,
+      "y": 0.8
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "id": "B2-25-26",
+  "exam": "Final Assessment Test – April 2026",
+  "course": "BCSE304L - Theory of Computation",
+  "slot": "B2+TB2",
+  "note": "Answer ALL questions · 10 × 10 = 100 Marks",
+  "pages": 3,
+  "questions": [
+   {
+    "number": 1,
+    "pg": 1,
+    "y": 0.47,
+    "parts": [
+     {
+      "label": "a",
+      "text": "If C = {0,1}, then the power set of C, 2ᶜ is ____",
+      "co": "CO1",
+      "bl": "BL1",
+      "marks": "1",
+      "modules": [
+       "m1"
+      ]
+     },
+     {
+      "label": "b",
+      "text": "C* − C⁺ is ____",
+      "co": "CO1",
+      "bl": "BL1",
+      "marks": "1",
+      "modules": [
+       "m1"
+      ],
+      "and": true
+     },
+     {
+      "label": "c",
+      "text": "The word ‘format’ in formal language means ____",
+      "co": "CO1",
+      "bl": "BL1",
+      "marks": "1",
+      "modules": [
+       "m1"
+      ],
+      "and": true
+     },
+     {
+      "label": "d",
+      "text": "The grammar G has production of the form P: X → 0Y | Y0 | a, where V = {X,Y}, T = {0,a}, {X}. Then the type of grammar G is called ____",
+      "co": "CO1",
+      "bl": "BL1",
+      "marks": "2",
+      "modules": [
+       "m1"
+      ],
+      "and": true
+     },
+     {
+      "label": "e",
+      "text": "Represent diagrammatically hierarchy of languages and the machine that can recognize them as defined by Chomsky",
+      "co": "CO1",
+      "bl": "BL1",
+      "marks": "5",
+      "modules": [
+       "m7"
+      ],
+      "and": true
+     }
+    ]
+   },
+   {
+    "number": 2,
+    "pg": 1,
+    "y": 0.68,
+    "parts": [
+     {
+      "label": "a",
+      "text": "Find an NFA with three states that accepts the language\nL = {aⁿ | n ≥ 1} ∪ {bᵐaᵏ | m ≥ 0, k ≥ 0}",
+      "co": "CO2",
+      "bl": "BL3",
+      "marks": "5",
+      "modules": [
+       "m2"
+      ]
+     },
+     {
+      "label": "b",
+      "text": "Do you think the language in part (a) can be accepted by an NFA with fewer than three states? Justify with finite state Machine.",
+      "co": "CO2",
+      "bl": "BL3",
+      "marks": "5",
+      "modules": [
+       "m2"
+      ],
+      "and": true
+     }
+    ]
+   },
+   {
+    "number": 3,
+    "pg": 1,
+    "y": 0.8,
+    "parts": [
+     {
+      "label": "",
+      "text": "Construct a minimized DFA for the given Regular Expression (a|b)*abb",
+      "co": "CO2",
+      "bl": "BL3",
+      "marks": "10",
+      "modules": [
+       "m3"
+      ]
+     }
+    ]
+   },
+   {
+    "number": 4,
+    "pg": 1,
+    "y": 0.83,
+    "parts": [
+     {
+      "label": "a",
+      "text": "Write the regular expression for each of the following languages over the set Σ = {0,1}\nset of all strings ending with 011",
+      "co": "CO2",
+      "bl": "BL3",
+      "marks": "2",
+      "modules": [
+       "m3"
+      ]
+     },
+     {
+      "label": "b",
+      "text": "set of all strings with atleast one 0 followed by atleast one 1",
+      "co": "CO2",
+      "bl": "BL3",
+      "marks": "2",
+      "modules": [
+       "m3"
+      ],
+      "and": true,
+      "pg": 2,
+      "y": 0.08
+     },
+     {
+      "label": "c",
+      "text": "set of all strings whose last two symbols are the same",
+      "co": "CO2",
+      "bl": "BL3",
+      "marks": "2",
+      "modules": [
+       "m3"
+      ],
+      "and": true,
+      "pg": 2,
+      "y": 0.11
+     },
+     {
+      "label": "d",
+      "text": "set of all strings in which total number of 0’s are divisible by 3",
+      "co": "CO2",
+      "bl": "BL3",
+      "marks": "2",
+      "modules": [
+       "m3"
+      ],
+      "and": true,
+      "pg": 2,
+      "y": 0.14
+     },
+     {
+      "label": "e",
+      "text": "set of all strings with atleast two 1’s",
+      "co": "CO2",
+      "bl": "BL3",
+      "marks": "2",
+      "modules": [
+       "m3"
+      ],
+      "and": true,
+      "pg": 2,
+      "y": 0.18
+     }
+    ]
+   },
+   {
+    "number": 5,
+    "pg": 2,
+    "y": 0.21,
+    "parts": [
+     {
+      "label": "a",
+      "text": "Write the Grammar G for the following languages:\nL = {aⁿbᵐcᵐdⁿ | n, m ≥ 1}",
+      "co": "CO3",
+      "bl": "BL3",
+      "marks": "5",
+      "modules": [
+       "m4"
+      ]
+     },
+     {
+      "label": "b",
+      "text": "L = {w ∈ (a,b)* | nₐ(w) ≠ n_b(w)}",
+      "co": "CO3",
+      "bl": "BL3",
+      "marks": "5",
+      "modules": [
+       "m4"
+      ],
+      "and": true,
+      "pg": 2,
+      "y": 0.27
+     }
+    ]
+   },
+   {
+    "number": 6,
+    "pg": 2,
+    "y": 0.31,
+    "parts": [
+     {
+      "label": "a",
+      "text": "Check the following grammar is ambiguous or not.\nG = (V, T, P, S), V = {S, X}, T = {a, b}\nS→ XX\nX→ XXX\nX→ a\nX→ bX\nX→ Xb",
+      "co": "CO2",
+      "bl": "BL2",
+      "marks": "5",
+      "modules": [
+       "m4"
+      ]
+     },
+     {
+      "label": "b",
+      "text": "Write the equivalent right linear grammar for the given left linear grammar.\nS→B1 | A0 | C0\nA→C0 | A1 | B1 | 0\nB→B1 | 1\nC→A0",
+      "co": "",
+      "bl": "",
+      "marks": "5",
+      "modules": [
+       "m3"
+      ],
+      "and": true,
+      "pg": 2,
+      "y": 0.52
+     }
+    ]
+   },
+   {
+    "number": 7,
+    "pg": 2,
+    "y": 0.68,
+    "parts": [
+     {
+      "label": "",
+      "text": "Explain the uses of normal forms in CFG and find the Griebach Normal Form grammar equivalent to the following CFG:\nS→ CA | BB\nA→ a\nB→ b | SB\nC→ b",
+      "co": "CO3",
+      "bl": "BL2",
+      "marks": "10",
+      "modules": [
+       "m4"
+      ]
+     }
+    ]
+   },
+   {
+    "number": 8,
+    "pg": 3,
+    "y": 0.05,
+    "parts": [
+     {
+      "label": "",
+      "text": "Define a Non-deterministic Pushdown Automata (NPDA) formally. Design an NPDA to accept the language L = {wwᴿ | w ∈ (0,1)*}, representing even-length palindromes. Show the step by step transitions for the input string ‘0110’.",
+      "co": "CO4",
+      "bl": "BL4",
+      "marks": "10",
+      "modules": [
+       "m5"
+      ]
+     }
+    ]
+   },
+   {
+    "number": 9,
+    "pg": 3,
+    "y": 0.16,
+    "parts": [
+     {
+      "label": "a",
+      "text": "Compare and contrast the Turing Machine as an Acceptor and as a Transducer. Provide a formal definition for both.",
+      "co": "CO1",
+      "bl": "BL2",
+      "marks": "10",
+      "modules": [
+       "m6"
+      ]
+     },
+     {
+      "label": "b",
+      "text": "Design a Transition Table for a Turing Machine Transducer that computes the 2’s complement of a binary string.",
+      "co": "CO1",
+      "bl": "BL2",
+      "marks": "10",
+      "modules": [
+       "m6"
+      ],
+      "pg": 3,
+      "y": 0.25
+     }
+    ]
+   },
+   {
+    "number": 10,
+    "pg": 3,
+    "y": 0.3,
+    "parts": [
+     {
+      "label": "a(i)",
+      "text": "When we say a problem is decidable? Give examples of decidable problems",
+      "co": "CO2",
+      "bl": "BL3",
+      "marks": "5",
+      "modules": [
+       "m7"
+      ]
+     },
+     {
+      "label": "a(ii)",
+      "text": "Differentiate recursive and recursively enumerable languages.",
+      "co": "CO2",
+      "bl": "BL3",
+      "marks": "5",
+      "modules": [
+       "m7"
+      ],
+      "and": true
+     },
+     {
+      "label": "b(i)",
+      "text": "Find whether the following languages are recursive or recursive enumerable.\nI. Union of two recursive languages\nII. Union of two recursively enumerable languages",
+      "co": "CO2",
+      "bl": "BL3",
+      "marks": "5",
+      "modules": [
+       "m7"
+      ],
+      "pg": 3,
+      "y": 0.42
+     },
+     {
+      "label": "b(ii)",
+      "text": "Describe Post Correspondence problem? Is post correspondence problem solvable.",
+      "co": "CO2",
+      "bl": "BL3",
+      "marks": "5",
+      "modules": [
+       "m7"
+      ],
+      "and": true
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "id": "E1-25-26",
+  "exam": "Final Assessment Test – April 2026",
+  "course": "BCSE304L - Theory of Computation",
+  "slot": "E1+TE1",
+  "note": "Answer ALL questions · 10 × 10 = 100 Marks",
+  "pages": 3,
+  "questions": [
+   {
+    "number": 1,
+    "pg": 1,
+    "y": 0.43,
+    "parts": [
+     {
+      "label": "",
+      "text": "Let the alphabet, Σ = {a, b}\nFind the following:\na) List all strings of length ≤ 2 over Σ.\nb) L* and L⁺\nc) Find the number of strings of length 3 over Σ.\nd) Write two examples of strings that belong to Σ*.",
+      "co": "CO4",
+      "bl": "BL1",
+      "marks": "10",
+      "modules": [
+       "m1"
+      ]
+     }
+    ]
+   },
+   {
+    "number": 2,
+    "pg": 1,
+    "y": 0.55,
+    "parts": [
+     {
+      "label": "",
+      "text": "Design a Finite State Machine for an Unmanned Railway crossing gate as shown in the figure below:\n{{fig:E1-25-26-fig2}}\nThe unmanned Railway crossing gate will be automatically performing the following operations like opening, opened, closed and closing state based on the signal received from main control system. Assume that the start state is open and the final state is closed. Your design must consider all possible cases / conditions, and you must define the inputs and the states relevant to real-world unmanned railway crossing gate scenario. Ensure that your design will satisfy the above-mentioned critical problem statement.",
+      "co": "CO1",
+      "bl": "BL3",
+      "marks": "10",
+      "modules": [
+       "m2"
+      ]
+     }
+    ]
+   },
+   {
+    "number": 3,
+    "pg": 2,
+    "y": 0.09,
+    "parts": [
+     {
+      "label": "",
+      "text": "Derive a regular expression from the given deterministic finite automata using Arden’s theorem.\n{{fig:E1-25-26-fig3}}",
+      "co": "CO2",
+      "bl": "BL3",
+      "marks": "10",
+      "modules": [
+       "m3"
+      ]
+     }
+    ]
+   },
+   {
+    "number": 4,
+    "pg": 2,
+    "y": 0.25,
+    "parts": [
+     {
+      "label": "a",
+      "text": "Give a regular expression for the following language L?\nL = {w | w ∈ {a, b}*} where every occurrence of “a” is followed by “b”.",
+      "co": "CO2",
+      "bl": "BL4",
+      "marks": "",
+      "modules": [
+       "m3"
+      ]
+     },
+     {
+      "label": "b",
+      "text": "Give the strings accepted by the language L.",
+      "co": "CO2",
+      "bl": "BL4",
+      "marks": "",
+      "modules": [
+       "m3"
+      ],
+      "and": true
+     },
+     {
+      "label": "c",
+      "text": "Construct a DFA for the above given language.",
+      "co": "CO2",
+      "bl": "BL4",
+      "marks": "",
+      "modules": [
+       "m2"
+      ],
+      "and": true
+     }
+    ]
+   },
+   {
+    "number": 5,
+    "pg": 2,
+    "y": 0.37,
+    "parts": [
+     {
+      "label": "",
+      "text": "Convert the given Non-deterministic Finite Automata to a Deterministic Finite Automata?\nNote: Q0 - start state and Q1 - final state\n| State/Inputs | a | b |\n| →Q0 | Q1,Q2,Q3 | Q2,Q3 |\n| Q1* | Q1,Q2 | Q2,Q3 |\n| Q2 | φ | Q3 |\n| Q3 | Q4 | Q2,Q3,Q4 |\n| Q4 | φ | φ |",
+      "co": "CO1",
+      "bl": "BL3",
+      "marks": "10",
+      "modules": [
+       "m2"
+      ]
+     }
+    ]
+   },
+   {
+    "number": 6,
+    "pg": 2,
+    "y": 0.54,
+    "parts": [
+     {
+      "label": "",
+      "text": "Give the grammar to generate the context-free language L = {aⁱbʲcᵏ | i, j, k ≥ 0 and either i = j or j = k}. Check whether the generated grammar is ambiguous or not. If your answer is Yes or No, justify your answer.",
+      "co": "CO3",
+      "bl": "BL2",
+      "marks": "10",
+      "modules": [
+       "m4"
+      ]
+     }
+    ]
+   },
+   {
+    "number": 7,
+    "pg": 2,
+    "y": 0.6,
+    "parts": [
+     {
+      "label": "",
+      "text": "Using Cocke-Younger-Kasami Algorithm check whether the string 000111 is a member of the L(G) defined with the Grammar Rules\nP: S→ε | AB | XB; Y→AB | XB; X → AY; A→0; B→1",
+      "co": "CO3",
+      "bl": "BL3",
+      "marks": "10",
+      "modules": [
+       "m4"
+      ]
+     }
+    ]
+   },
+   {
+    "number": 8,
+    "pg": 2,
+    "y": 0.68,
+    "parts": [
+     {
+      "label": "",
+      "text": "Design a Push-Down Automata that accept the language L = {wwᴿ | w ∈ (a, b)⁺} with empty stack. Validate your design by using “the strings abba and aaba” and give the instantaneous description to match your design.",
+      "co": "CO1",
+      "bl": "BL3",
+      "marks": "10",
+      "modules": [
+       "m5"
+      ]
+     }
+    ]
+   },
+   {
+    "number": 9,
+    "pg": 2,
+    "y": 0.79,
+    "parts": [
+     {
+      "label": "a",
+      "text": "Construct a Turing machine that accept the language L = {a^(2ⁿ) | n ≥ 0}. Give the Instantaneous description of the string “aaaa” to verify the correctness of your design.",
+      "co": "CO1",
+      "bl": "BL3",
+      "marks": "10",
+      "modules": [
+       "m6"
+      ]
+     },
+     {
+      "label": "b",
+      "text": "Construct a Turing machine that perform the division operation using unary representation numbers?\nInput format: 111111011 (6 ÷ 2)\nOutput format: 111 (Result: 3)",
+      "co": "CO1",
+      "bl": "BL3",
+      "marks": "10",
+      "modules": [
+       "m6"
+      ],
+      "pg": 3,
+      "y": 0.25
+     }
+    ]
+   },
+   {
+    "number": 10,
+    "pg": 3,
+    "y": 0.33,
+    "parts": [
+     {
+      "label": "a",
+      "text": "Prove that the given languages L1 & L2 are closure under recursive language closure properties such as Union, Intersection, Concatenation and Kleene star\nL1 = { 1ⁿ2ⁿ3ⁿ | n >= 0} and\nL2 = { 4ᵐ5ᵐ6ᵐ | m >= 0}",
+      "co": "CO2",
+      "bl": "BL2",
+      "marks": "10",
+      "modules": [
+       "m7"
+      ]
+     },
+     {
+      "label": "b",
+      "text": "Explain post correspondence problem and determine whether the given lists have the Post Correspondence Problem solution or not.\n| List A | List B |\n| 110 | 110110 |\n| 0011 | 00 |\n| 0110 | 110 |",
+      "co": "CO2",
+      "bl": "BL2",
+      "marks": "10",
+      "modules": [
+       "m7"
+      ],
+      "pg": 3,
+      "y": 0.45
+     }
+    ]
+   }
+  ]
+ }
+]
