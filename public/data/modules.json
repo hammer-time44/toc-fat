@@ -24,8 +24,7 @@
     "link": "Grammar Types & Basics"
    }
   ],
-  "hours": 4,
-  "note": "Syllabus: Recall on proof techniques in mathematics · Overview of computational models · Languages and grammars · Alphabets · Strings · Operations on languages · Overview on automata."
+  "hours": 4
  },
  {
   "id": "m2",
@@ -70,8 +69,7 @@
     "link": "DFA Operations (Product, Complement, Reversal)"
    }
   ],
-  "hours": 8,
-  "note": "Syllabus: Finite automata (FA) · DFA · NFA · NFA with ε-transitions · NFA without ε-transition, conversion of NFA to DFA · Equivalence of NFA and DFA · Minimization of DFA."
+  "hours": 8
  },
  {
   "id": "m3",
@@ -116,8 +114,7 @@
     "link": "Closure Properties of Regular Languages"
    }
   ],
-  "hours": 7,
-  "note": "Syllabus: Regular expression · FA and regular expressions: FA to regular expression and regular expression to FA · Pattern matching and regular expressions · Regular grammar and FA · Pumping lemma for regular languages · Closure properties of regular languages."
+  "hours": 7
  },
  {
   "id": "m4",
@@ -168,8 +165,7 @@
     "link": "Closure Properties & Pumping Lemma for CFL"
    }
   ],
-  "hours": 7,
-  "note": "Syllabus: CFG · Derivations · Parse trees · Ambiguity in CFG · CYK algorithm · Simplification of CFG: elimination of useless symbols, unit productions, null productions · Normal forms for CFG: CNF and GNF · Pumping lemma for CFL · Closure properties of CFL."
+  "hours": 7
  },
  {
   "id": "m5",
@@ -190,8 +186,7 @@
     "link": "DPDA vs NPDA"
    }
   ],
-  "hours": 5,
-  "note": "Syllabus: Definition of the pushdown automata · Languages of a pushdown automata · Power of non-deterministic pushdown automata and deterministic pushdown automata."
+  "hours": 5
  },
  {
   "id": "m6",
@@ -217,8 +212,7 @@
    }
   ],
   "priority2": [],
-  "hours": 6,
-  "note": "Syllabus: Turing machines as acceptor and transducer · Multi head and multi tape Turing machines · Universal Turing machine · The halting problem · Turing-Church thesis."
+  "hours": 6
  },
  {
   "id": "m7",
@@ -244,7 +238,6 @@
    }
   ],
   "priority2": [],
-  "hours": 6,
-  "note": "Syllabus: Recursive and recursively enumerable languages · Language that is not recursively enumerable (RE) · Computable functions · Chomsky hierarchy · Undecidable problems · Post’s Correspondence Problem."
+  "hours": 6
  }
 ]
