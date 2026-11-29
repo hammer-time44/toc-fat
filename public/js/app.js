@@ -12,7 +12,7 @@ const fatEl = document.getElementById("fatBtn");
 const extEl = document.getElementById("extBtn");
 const topEl = document.querySelector(".top");
 const impEl = document.getElementById("impBtn");
-const distrEl = document.getElementById("distrBtn");
+const midEl = document.getElementById("midBtn");
 const heroEl = document.getElementById("hero");
 const tabsRowEl = document.getElementById("tabsRow");
 const scrollEl = document.getElementById("scroll");
@@ -165,7 +165,7 @@ function renderCloud(term) {
   const dn = allT.filter((r) => isDone(topicKey(m.id, r))).length;
   const a = filterTopics(plain ? m.priority1.concat(m.priority2) : m.priority1, term);
   const b = plain ? [] : filterTopics(m.priority2, term);
-  let h = marksStrip() + overallCard();
+  let h = overallCard();
   h += "<h1>" + m.id.toUpperCase() + " – " + esc(m.title) + "</h1>";
   h += '<div class="stat">' + (m.marks ? '<span class="pill marks-pill' + (m.marks >= 7 ? " big" : "") + '">' + mkLabel(m) + " hrs</span>" : "") + (m.questions ? '<span class="pill">' + qLabel(m) + "</span>" : "") + (plain ? '<span class="pill">' + (m.priority1.length + m.priority2.length) + " topics</span>" : '<span class="pill">' + m.priority1.length + ' must prepare</span><span class="pill">' + m.priority2.length + " important</span>") + '<span class="pill study-only">' + dn + " / " + allT.length + ' done</span></div><div class="bar"><i style="width:' + Math.round((dn / allT.length) * 100) + '%"></i></div>';
   if (a.length) h += (plain ? "" : '<span class="chip p1">Priority 1 – Must prepare</span>') + (plain ? '<div style="height:var(--s2)"></div>' : "") + topicTable(a, plain, m.id);
@@ -421,32 +421,58 @@ function renderTopic(term) {
   markTabs(curT);
 }
 
-/* ---------- distr view: marks distribution ---------- */
-function renderDistr() {
-  let list = "", notes = "";
-  MODS.forEach((x) => { if (x.marks) list += "<p>" + x.id.toUpperCase() + " - " + mkLabel(x) + " hrs</p>"; if (x.note) notes += "<p class=\"note\">" + esc(x.note) + "</p>"; });
-  bodyEl.innerHTML = "<h1>Contact hours</h1>" + marksStrip(true) + '<div class="imp-list">' + list + "</div>" + notes;
+/* ---------- imp view: important questions ---------- */
+const IMP_QS = [
+  { tag: "PDA", parts: [
+    { t: "Construct a Push Down Automata that accepts L = {aⁿbⁿ ; n ≥ 1} accepted by the Final State." } ] },
+  { tag: "CFG · CNF", parts: [
+    { t: "Convert the given CFG into CNF.\nG = ({S, A, B}, {0, 1}, P, S)\nThe productions are\nS → 0A0 | 1B1 | BB\nA → C\nB → S | A\nC → S | ε" } ] },
+  { tag: "Pumping lemma", parts: [
+    { t: "Define Pumping Lemma and give its applications. Apply pumping lemma to prove L = {aⁿb²ⁿ | n ≥ 0} is not regular." } ] },
+  { tag: "Turing machine", parts: [
+    { t: "Design a Turing Machine to recognize the language L = {aⁿbⁿ ; n > 0} and test whether the strings w = “aabb” and “abbb” are accepted or not." } ] },
+  { tag: "Grammar · FA", parts: [
+    { l: "i", t: "Construct a Finite Automata from the given Left Linear Grammar\nS → Ab\nS → Sb\nA → Aa\nA → a" },
+    { l: "ii", t: "Find a right most derivation for “aaabbabbba” with the productions.\nP : S → aB | bA, A → a | S | bAA, B → b | bS | aBB" } ] },
+  { tag: "Decidability", parts: [
+    { t: "Define a decidable problem in computability theory and list three classic examples of decidable decision problems." } ] },
+  { tag: "Recursive vs RE", parts: [
+    { t: "Distinguish between recursive languages and recursively enumerable (RE) languages with respect to Turing machine acceptance, decidability, and closure properties." } ] },
+  { tag: "Chomsky hierarchy", parts: [
+    { t: "Explain the Chomsky hierarchy of grammars by comparing Type-0, Type-1, Type-2, and Type-3 grammars based on their production rules, language-generating capabilities, and corresponding computational models. Explain why Type-3 grammars are considered more restrictive than Type-2 grammars." } ] }
+];
+function renderImpQs() {
+  let list = "";
+  IMP_QS.forEach((x, n) => {
+    list += '<li class="q" data-qn="' + (n + 1) + '"><div class="qn" aria-hidden="true">' + (n + 1) + '</div><div class="qb">';
+    x.parts.forEach((p) => {
+      list += '<div class="part"><p>' + (p.l ? '<span class="pl">' + p.l + ")</span>" : "") + esc(p.t) + "</p></div>";
+    });
+    list += "</div></li>";
+  });
+  bodyEl.innerHTML = "<h1>Important</h1>" + '<ol class="qs">' + list + "</ol>";
 }
 
-/* ---------- imp view: two pictures, swipe or arrows ---------- */
+/* ---------- pictures: two pictures, swipe or arrows ---------- */
 const IMP_IMGS = [];
-function renderImp() {
-  if (!IMP_IMGS.length) { bodyEl.innerHTML = "<h1>Important</h1><p class=\"none\">Nothing added yet.</p>"; return; }
+const MID_IMGS = ["midterm/midterm-1.jpg", "midterm/midterm-2.jpg"];
+function renderImp(imgs = IMP_IMGS, heading = "Important") {
+  if (!imgs.length) { bodyEl.innerHTML = "<h1>" + heading + "</h1><p class=\"none\">Nothing added yet.</p>"; return; }
   let slides = "", dots = "";
-  IMP_IMGS.forEach((src, n) => {
-    slides += '<div class="imp-slide"><img src="' + src + '" alt="Important notes, page ' + (n + 1) + '" draggable="false"></div>';
+  imgs.forEach((src, n) => {
+    slides += '<div class="imp-slide"><img src="' + src + '" alt="' + heading + ', page ' + (n + 1) + '" draggable="false"></div>';
     dots += '<button type="button" class="imp-dot" data-i="' + n + '" aria-label="Picture ' + (n + 1) + '"></button>';
   });
-  bodyEl.innerHTML = "<h1>Important</h1>" +
-    '<div class="imp-wrap"><div class="imp-car" tabindex="0" aria-label="Important notes pictures">' + slides + "</div>" +
+  bodyEl.innerHTML = "<h1>" + heading + "</h1>" +
+    '<div class="imp-wrap"><div class="imp-car" tabindex="0" aria-label="Pictures">' + slides + "</div>" +
     '<div class="imp-nav"><button type="button" class="icon-btn imp-prev" aria-label="Previous picture">&#8249;</button>' + dots +
     '<button type="button" class="icon-btn imp-next" aria-label="Next picture">&#8250;</button></div></div>';
   const car = bodyEl.querySelector(".imp-car");
   const ds = bodyEl.querySelectorAll(".imp-dot");
   const step = () => car.clientWidth + 16;
-  const idx = () => Math.max(0, Math.min(IMP_IMGS.length - 1, Math.round(car.scrollLeft / step())));
+  const idx = () => Math.max(0, Math.min(imgs.length - 1, Math.round(car.scrollLeft / step())));
   const sync = () => ds.forEach((d, n) => d.classList.toggle("on", n === idx()));
-  const to = (n) => car.scrollTo({ left: Math.max(0, Math.min(IMP_IMGS.length - 1, n)) * step(), behavior: "smooth" });
+  const to = (n) => car.scrollTo({ left: Math.max(0, Math.min(imgs.length - 1, n)) * step(), behavior: "smooth" });
   car.addEventListener("scroll", sync, { passive: true });
   ds.forEach((d) => { d.onclick = () => to(+d.dataset.i); });
   bodyEl.querySelector(".imp-prev").onclick = () => to(idx() - 1);
@@ -569,30 +595,30 @@ function buildTabs() {
 }
 function render() {
   const term = q.value.trim().toLowerCase();
-  const bare = view === "imp" || view === "distr";
+  const bare = view === "imp" || view === "mid";
   if (!bare && builtView !== view) {
     buildTabs();
     builtView = view;
   }
-  titleEl.textContent = view === "fat" ? "fat" : view === "imp" ? "imp" : view === "distr" ? "distr" : view === "topic" ? "topic-wise" : "toc";
+  titleEl.textContent = view === "fat" ? "fat" : view === "imp" ? "imp" : view === "mid" ? "mid" : view === "topic" ? "topic-wise" : "toc";
   tabsEl.hidden = !tabList().length;
   heroEl.hidden = view !== "cloud";
-  document.querySelector(".composer-wrap").hidden = view === "cloud";
+  document.querySelector(".composer-wrap").hidden = view === "cloud" || view === "mid";
   backEl.hidden = view === "cloud";
   /* Off the home page the page-switch buttons stay invisible (but clickable) and fade in as the pointer gets close. */
   topEl.dataset.ghost = view === "cloud" ? "" : "1";
   fatEl.hidden = view === "fat";
   topicEl.hidden = view === "topic";
   impEl.hidden = view === "imp";
-  distrEl.hidden = view === "distr";
-  if (view === "cloud") [extEl, fatEl, topicEl, impEl, distrEl].forEach((b) => b.style.removeProperty("--near"));
+  midEl.hidden = view === "mid";
+  if (view === "cloud") [extEl, fatEl, topicEl, impEl, midEl].forEach((b) => b.style.removeProperty("--near"));
   { const kw = document.getElementById("keysWrap"); kw.hidden = view !== "imp"; document.getElementById("featWrap").hidden = view !== "imp"; if (view !== "imp") { document.getElementById("keysMenu").hidden = true; document.getElementById("keysBtn").setAttribute("aria-expanded", "false"); document.getElementById("featMenu").hidden = true; document.getElementById("featBtn").setAttribute("aria-expanded", "false"); } }
   tabsRowEl.hidden = bare;
   tabsRowEl.dataset.view = view;
   if (bare) {
     countEl.hidden = true;
     q.placeholder = "Search is available on the cloud and fat pages";
-    return view === "imp" ? renderImp() : renderDistr();
+    return view === "imp" ? renderImpQs() : renderImp(MID_IMGS, "Mid");
   }
   q.placeholder = view === "topic" ? "Search topics or questions" : view === "fat" ? "Search by question no. (Q5) or text" : MODS.length ? "Search topics" : "Search is available on the fat page";
   if (view === "fat") renderFat(term);
@@ -601,10 +627,10 @@ function render() {
 }
 function parse(hash) {
   const h = (hash || "").replace("#", "").toLowerCase();
-  if (h === "imp") {
+  if (h === "mid") {
+    view = "mid";
+  } else if (h === "imp") {
     view = "imp";
-  } else if (h === "distr") {
-    view = "distr";
   } else if (h.startsWith("topic")) {
     view = "topic";
     const id = h.split("-")[1];
@@ -715,6 +741,7 @@ async function init() {
     }
     const typing = /^(INPUT|TEXTAREA|SELECT)$/.test((document.activeElement || {}).tagName || "");
     const plain = !e.metaKey && !e.ctrlKey && !e.altKey;
+    if ((e.key === "i" || e.key === "I") && !typing && plain && !e.shiftKey && view !== "imp" && READY) { e.preventDefault(); go("imp"); return; }
     if (e.key === "?" && view === "imp" && !typing && plain) { e.preventDefault(); setKeys(keysMenu.hidden); return; }
     if (e.key === "Escape" && !keysMenu.hidden) { e.preventDefault(); setKeys(false); keysBtn.focus(); return; }
     if (e.key === "Escape" && !featMenu.hidden) { e.preventDefault(); setFeat(false); featBtn.focus(); return; }
@@ -725,9 +752,9 @@ async function init() {
   fatEl.onclick = () => go("fat-" + (PAPERS.length ? PAPERS[0].id.toLowerCase() : "b1-23-24"));
   topicEl.onclick = () => go("topic-" + (TOPICS.length ? TOPICS[0].id : "m1"));
   impEl.onclick = () => go("imp");
-  distrEl.onclick = () => go("distr");
+  midEl.onclick = () => go("mid");
   document.addEventListener("keydown", onKey);
-  backEl.onclick = () => go((view === "imp" || view === "distr") && MODS[cur] ? MODS[cur].id : view === "topic" && TOPICS[curT] ? TOPICS[curT].id : view === "fat" && MODS[cur] ? MODS[cur].id : "m1");
+  backEl.onclick = () => go((view === "imp" || view === "mid") && MODS[cur] ? MODS[cur].id : view === "topic" && TOPICS[curT] ? TOPICS[curT].id : view === "fat" && MODS[cur] ? MODS[cur].id : "m1");
   bodyEl.addEventListener("click", (e) => {
     const pvb = e.target.closest ? e.target.closest("[data-pv]") : null;
     if (pvb) { openPaper(pvb.getAttribute("data-pv")); return; }
@@ -752,7 +779,7 @@ async function init() {
       go(a.getAttribute("data-go"));
     }
   });
-  const ghosts = [extEl, fatEl, topicEl, impEl, distrEl, keysBtn, featBtn];
+  const ghosts = [extEl, fatEl, topicEl, impEl, midEl, keysBtn, featBtn];
   document.addEventListener("pointermove", (e) => {
     if (!topEl.dataset.ghost || e.pointerType === "touch") return;
     ghosts.forEach((b) => {
